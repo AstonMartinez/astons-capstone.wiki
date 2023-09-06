@@ -98,4 +98,43 @@
 ### Updating an Avatar
 * As a logged-in user, I want to be able to update my avatar
   * When I'm on the /my-profile page or the /my-dashboard page:
-    * I can click on my avatar or the "Customize Avatar" button to get
+    * I can click on my avatar or the "Customize Avatar" button to get to the customization options
+
+## 4. To-Dos
+### Create To-Dos
+* As a logged-in user, I want to be able to create a new to-do for myself
+  * When I'm on the /my-dashboard page:
+    * I can create a new to-do and have it added to my to-do list
+
+### Viewing To-Dos
+* As a logged-in user, I want to be able to view my current to-dos
+  * When I'm on the /my-dashboard page:
+    * I can view a list of all my to-do tasks
+    * I can click on a single to-do to open a modal and review the details of it.
+
+### Updating To-Dos
+* As a logged-in user, I want to be able to update my to-dos
+  * When I'm on the /my-dashboard page:
+    * While viewing the details of a to-do task, I can also edit and save updated details
+      * So that I can change my to-dos to match what I need to get done that day
+
+### Deleting To-Dos
+* As a logged-in user, I want to be able to delete to-dos I no longer need or want
+  * When I'm on the /my-dashboard page:
+    * While viewing the details of a to-do, I can scroll to the bottom of the modal and click the "Delete this to-do" button to remove the task from my list
+      * So that I can get rid of to-dos that have been canceled or no longer match what I need to get done that day
+
+## Bonus Features
+### 5. Drag and Drop
+* Logged-in users will be able to drag and drop habits, dailies, and to-dos to re-arrange their lists
+
+### 6. Leveling Up
+* Upon successful completion of a habit, daily, or to-do task, logged-in users will be able to gain experience points and level up to improve their stats
+
+## Future Implementations
+### 7. Questing with Friends
+* Logged-in users can add friends to a group/party and complete quests together by sticking to their habits, dailies, and to-dos
+* Logged-in users can gain achievements through questing
+
+### 8. More Customization Options
+* Logged-in users will have more options for customizing their avatars and building their stats
